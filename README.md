@@ -9,6 +9,14 @@ Bu uygulama, sizin ve arkadaşınızın aynı anda birlikte video izlemesine yar
 
 ## Kurulum
 
+<<<<<<< HEAD
+=======
+## Windows
+1. Projenin kaynak kodlarını indirin ve klasörü açın.
+2. Klasördeki start.bat dosyasını çalıştrın ve bekleyin
+
+## Lİnux
+>>>>>>> ef9bb887ffccf9052497f232ed252d793ff77a8e
 1. Projenin kaynak kodlarını indirin ve klasörü açın.
 2. Klasör içinde bir terminal açıp şu komutu çalıştırın:
 
