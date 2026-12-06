@@ -9,7 +9,6 @@ Bu uygulama, sizin ve arkadaşınızın aynı anda birlikte video izlemesine yar
 
 ## Kurulum
 
-<<<<<<< HEAD
 =======
 ## Windows
 1. Projenin kaynak kodlarını indirin ve klasörü açın.
